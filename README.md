@@ -12,3 +12,7 @@ Included:
 * phpstan - always latest version (from official image)
 * psalm - always latest version (from hyperized/psalm)
 * npm - always latest version (from node:alpine)
+
+---
+
+[fullbl.it](https://fullbl.it)
